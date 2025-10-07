@@ -1,0 +1,20 @@
+/* 基本設定 */
+@use './default/_font-face';
+@use './default/_global';
+
+/* modules */
+@use 'modules/_header';
+@use 'modules/_text-rotate.scss';
+@use 'modules/_header-to.scss';
+@use 'modules/_cta.scss';
+@use 'modules/_introduction.scss';
+@use 'modules/_lineup.scss';
+@use 'modules/_feature.scss';
+@use 'modules/_about-us.scss';
+@use 'modules/_voice.scss';
+@use 'modules/_flow.scss';
+@use 'modules/_faq.scss';
+@use 'modules/_cta2.scss';
+
+
+

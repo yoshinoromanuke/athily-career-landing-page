@@ -1,0 +1,460 @@
+@charset "utf-8";
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 FLOW 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+@use '../default/_index' as *;
+
+.flow {
+    overflow: hidden;
+    margin: 0 0 0 0;
+    .title {
+        overflow: hidden;
+        position: relative;
+        color: #ffffff;
+        background: $main-color;
+        text-align: center;
+        padding: 30px 0 30px 0;
+        h3 {
+            color: #ffffff;
+            font-weight: bold;
+            transform: skew(-15deg);
+            border: solid 2px #ffffff;
+            text-align: center;
+            font-size: 20px;
+            width: 270px;
+            margin: 0 auto 5px;
+            padding: 10px 15px;
+            span {
+                display: block;
+                transform: skew(15deg);
+            }
+        }
+
+
+        h2 {
+            font-style: normal;
+            font-weight: 700;
+            line-height: 1.35;
+            font-size: 40px;
+            margin: 10px 0 10px 0;
+        }
+
+        .caption {
+            font-weight: 500;
+            font-size: 17px;
+            margin: 0 0 0 0;
+            padding: 0 0 5px 0;
+        }
+    }
+    .container {
+        background-image: radial-gradient(at 0% 50%, hsla(355,100%,93%,1) 0px, transparent 50%),
+        radial-gradient(at 80% 50%, hsla(0,100%,97%,1) 0px, transparent 50%),
+        radial-gradient(at 80% 100%, hsla(355,100%,96%,1) 0px, transparent 50%),
+        radial-gradient(at 0% 0%, hsla(340,100%,96%,1) 0px, transparent 50%);
+        background-size: cover;
+        background-color: hsla(0,0%,100%,1);
+        .box-wrapper {
+            max-width: 1280px;
+            margin: 0 auto 0;
+            padding: 60px 2% 60px 2%;
+            .box {
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                box-shadow: $box-shadow-main;
+                background: #ffffff;
+                margin: 15px 0 0 0;
+                padding: 20px 45px 20px 20px;
+                .left {
+                    display: flex;
+                    align-items: center;
+                    .number {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border: solid 3px $main-color;
+                        border-radius: 50%;
+                        width: 100px;
+                        height: 100px;
+                        span {
+                            color: $main-color;
+                            font-family: "Jost";
+                            font-weight: 500;
+                            letter-spacing: -2px;
+                            font-size: 40px;
+                        }
+                    }
+                    h3 {
+                        color: $black22-color;
+                        font-size: 30px;
+                        padding: 0 0 0 20px;
+                    }
+                }
+
+                .right {
+                    width: 60%;
+                    padding: 0 0 0 0;
+                    .phrase {
+                        display: flex;
+                        align-items: center;
+                        .icon {
+                            overflow: hidden;
+                            border-radius: 50%;
+                            width: 60px;
+                            height: 60px;
+                            img {
+                                object-fit: cover;
+                                width: 100%;
+                                height: 100%;
+                            }
+                        }
+                        h4 {
+                            font-size: 22px;
+                            width: calc(100% - 60px);
+                            padding: 0 0 0 20px;
+                            span {
+                                color: $main-color;
+                                border-bottom: solid 3px $main-color;
+                            }
+                        }
+                    }
+                    .sentence {
+                        margin: 5px 0 0 0;
+                        p {
+                            line-height: 1.7;
+                            font-size: 17px;
+                            span {
+                                font-weight: 500;
+                            }
+                        }
+                    }
+                }
+
+                .arrow {
+                    position: absolute;
+                    clip-path: polygon(100% 0, 0 0, 50% 100%);
+                    bottom: -15px;
+                    left: 50%;
+                    background: $main-color;
+                    width: 60px;
+                    height: 30px;
+                    margin: 0 auto 0;
+                }
+            }
+        }
+    }
+}
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+    .flow {
+        margin: 0 0 0 0;
+        .title {
+            padding: 30px 0 30px 0;
+            h3 {
+                font-size: 18px;
+                width: 270px;
+                margin: 0 auto 5px;
+                padding: 10px 15px;
+            }
+
+
+            h2 {
+                line-height: 1.35;
+                font-size: 36px;
+                margin: 10px 0 10px 0;
+            }
+
+            .caption {
+                font-size: 16px;
+                margin: 0 0 0 0;
+                padding: 0 0 5px 0;
+            }
+        }
+        .container {
+            .box-wrapper {
+                max-width: 100%;
+                margin: 0 auto 0;
+                padding: 60px 2% 60px 2%;
+                .box {
+                    margin: 20px 0 0 0;
+                    padding: 20px 35px 20px 25px;
+                    .left {
+                        display: flex;
+                        align-items: center;
+                        .number {
+                            width: 70px;
+                            height: 70px;
+                            span {
+                                letter-spacing: -2px;
+                                font-size: 32px;
+                            }
+                        }
+                        h3 {
+                            font-size: 27px;
+                            padding: 0 0 0 15px;
+                        }
+                    }
+
+                    .right {
+                        width: 60%;
+                        padding: 0 0 0 0;
+                        .phrase {
+                            .icon {
+                                width: 50px;
+                                height: 50px;
+                                img {
+                                    width: 100%;
+                                    height: 100%;
+                                }
+                            }
+                            h4 {
+                                font-size: 20px;
+                                width: calc(100% - 50px);
+                                padding: 0 0 0 15px;
+                            }
+                        }
+                        .sentence {
+                            margin: 15px 0 0 0;
+                            p {
+                                line-height: 1.7;
+                                font-size: 15px;
+                            }
+                        }
+                    }
+
+                    .arrow {
+                        clip-path: polygon(100% 0, 0 0, 50% 100%);
+                        bottom: -20px;
+                        left: 50%;
+                        width: 50px;
+                        height: 25px;
+                        margin: 0 auto 0;
+                    }
+                }
+            }
+        }
+    }
+} /* 1024px～1280px responsive-close */
+
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .flow {
+        margin: 0 0 0 0;
+        .title {
+            padding: 30px 0 30px 0;
+            h3 {
+                font-size: 18px;
+                width: 270px;
+                margin: 0 auto 5px;
+                padding: 10px 15px;
+            }
+
+
+            h2 {
+                line-height: 1.35;
+                font-size: 36px;
+                margin: 10px 0 10px 0;
+            }
+
+            .caption {
+                font-size: 16px;
+                margin: 0 0 0 0;
+                padding: 0 0 5px 0;
+            }
+        }
+        .container {
+            .box-wrapper {
+                max-width: 100%;
+                margin: 0 auto 0;
+                padding: 60px 2% 60px 2%;
+                .box {
+                    margin: 20px 0 0 0;
+                    padding: 20px 25px 20px 25px;
+                    .left {
+                        display: flex;
+                        align-items: center;
+                        .number {
+                            width: 40px;
+                            height: 40px;
+                            span {
+                                letter-spacing: -1px;
+                                font-size: 18px;
+                            }
+                        }
+                        h3 {
+                            font-size: 24px;
+                            padding: 0 0 0 10px;
+                        }
+                    }
+
+                    .right {
+                        width: 55%;
+                        padding: 0 0 0 0;
+                        .phrase {
+                            .icon {
+                                width: 50px;
+                                height: 50px;
+                                img {
+                                    width: 100%;
+                                    height: 100%;
+                                }
+                            }
+                            h4 {
+                                font-size: 19px;
+                                width: calc(100% - 50px);
+                                padding: 0 0 0 10px;
+                            }
+                        }
+                        .sentence {
+                            margin: 15px 0 0 0;
+                            p {
+                                line-height: 1.7;
+                                font-size: 14px;
+                            }
+                        }
+                    }
+
+                    .arrow {
+                        clip-path: polygon(100% 0, 0 0, 50% 100%);
+                        bottom: -20px;
+                        left: 50%;
+                        width: 50px;
+                        height: 25px;
+                        margin: 0 auto 0;
+                    }
+                }
+            }
+        }
+    }
+} /* 768px～1023px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+@media screen and (max-width: 767px) {
+    .flow {
+        padding: 1px 0 50px 0;
+        .title {
+            padding: 30px 0 30px 0;
+            h3 {
+                font-size: 4.75vw;
+                width: 75vw;
+                margin: 0 auto 5px;
+                padding: 10px 15px;
+                span {
+                    display: block;
+                    transform: skew(15deg);
+                }
+            }
+
+
+            h2 {
+                line-height: 1.35;
+                font-size: 7.75vw;
+                margin: 10px 0 10px 0;
+            }
+
+            .caption {
+                font-size: 3.75vw;
+                padding: 0 0 5px 0;
+            }
+        }
+        .container {
+            .box-wrapper {
+                max-width: 100%;
+                margin: 0 auto 0;
+                padding: 60px 2% 60px 2%;
+                .box {
+                    display: block;
+                    margin: 20px 0 0 0;
+                    padding: 20px 25px 20px 25px;
+                    .left {
+                        display: flex;
+                        align-items: center;
+                        .number {
+                            width: 12vw;
+                            height: 12vw;
+                            span {
+                                letter-spacing: -1px;
+                                font-size: 5vw;
+                            }
+                        }
+                        h3 {
+                            font-size: 6.5vw;
+                            padding: 0 0 0 10px;
+                        }
+                    }
+
+                    .right {
+                        width: 100%;
+                        padding: 15px 0 0 0;
+                        .phrase {
+                            .icon {
+                                width: 13vw;
+                                height: 13vw;
+                                img {
+                                    width: 100%;
+                                    height: 100%;
+                                }
+                            }
+                            h4 {
+                                font-size: 4.75vw;
+                                width: calc(100% - 13vw);
+                                padding: 0 0 0 10px;
+                            }
+                        }
+                        .sentence {
+                            margin: 15px 0 0 0;
+                            p {
+                                line-height: 1.5;
+                                font-size: 4vw;
+                            }
+                        }
+                    }
+
+                    .arrow {
+                        clip-path: polygon(100% 0, 0 0, 50% 100%);
+                        bottom: -20px;
+                        left: 50%;
+                        width: 50px;
+                        height: 25px;
+                        margin: 0 auto 0;
+                    }
+                }
+            }
+        }
+    }
+} /* 767px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/

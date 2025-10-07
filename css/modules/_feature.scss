@@ -1,0 +1,734 @@
+@charset "utf-8";
+
+
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 FEATURE 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+@use '../default/_index' as *;
+
+.feature {
+    overflow: hidden;
+    position: relative;
+    margin: 50px 0 0 0;
+    .title {
+        position: relative;
+        padding: 40px 0 40px 0;
+        .back {
+            position: absolute;
+            z-index: 1;
+            color: #cccccc;
+            font-family: "Jost";
+            font-weight: 300;
+            opacity: 0.3;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            letter-spacing: 20px;
+            font-size: 130px;
+        }
+        .en {
+            font-family: "Antonio";
+            letter-spacing: 5px;
+            text-align: center;
+            font-size: 22px;
+        }
+        ul {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            li {
+                position: relative;
+                color: $main-color;
+                font-weight: 500;
+                letter-spacing: 3px;
+                font-size: 20px;
+                margin: 0 10px 0 0;
+                padding: 5px 25px 5px 25px;
+                &:before {
+                    @include gradeBorder(4px,3px);
+                }
+                &:last-child {
+                    margin: 0 0 0 0;
+                }
+            }
+        }
+        h2 {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            margin: 20px 0 0 0;
+            .sub {
+                letter-spacing: 2px;
+                font-size: 33px;
+            }
+            .main {
+                letter-spacing: 3px;
+                font-size: 45px;
+                .inner {
+                    position: relative;
+                    display: inline-block;
+                    color: $main-color;
+                    padding: 0 5px 0 5px;
+                    &::before {
+                        position: absolute;
+                        bottom: 0;
+                        left: 50%;
+                        transform: translate(-50%,0);
+                        background: $main-color;
+                        content: "";
+                        width: calc(100% - 10px);
+                        height: 3px;
+                    }
+                }
+            }
+        }
+    }
+    .box-wrapper {
+        max-width: 1920px;
+        margin: 0 auto 0;
+        padding: 0 2% 0 2%;
+        .box {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0 0 0;
+            padding: 50px 0 50px 0;
+            .deco {
+                position: absolute;
+                z-index: 1;
+                top: 0;
+                left: 0;
+                transform: translate(0%,0%) skew(-30deg);
+                background: linear-gradient(90deg,#ffe3e3 0%,#ffefef 30%,#fdf9f9  100%);
+                width: 87%;
+                height: 15%;
+            }
+            .thumb {
+                position: relative;
+                z-index: 2;
+                width: 600px;
+                height: 500px;
+                .image {
+                    position: relative;
+                    z-index: 2;
+                    clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                    width: 100%;
+                    height: 100%;
+                    img {
+                        transform: scale(1.1);
+                        object-fit: cover;
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+                .bg {
+                    position: absolute;
+                    z-index: 1;
+                    opacity: 0.3;
+                    clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                    top: 15px;
+                    left: 15px;
+                    background: repeating-linear-gradient(
+                    45deg,
+                    #ffffff,
+                    #ffffff 5px,
+                    $main-color 5px,
+                    $main-color 10px
+                    );
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+            .text {
+                position: relative;
+                z-index: 2;
+                padding: 0 0 0 70px;
+                h4 {
+                    color: $main-color;
+                    font-family: "Jost";
+                    font-weight: 400;
+                    .cover {
+                        display: inline-flex;
+                        align-items: center;
+                        border-top: solid 3px $main-color;
+                        border-bottom: solid 3px $main-color;
+                        .catch {
+                            letter-spacing: 3px;
+                            font-size: 20px;
+                        }
+                        .number {
+                            font-weight: 300;
+                            letter-spacing: -2px;
+                            font-size: 60px;
+                            padding: 0 0 0 10px;
+                        }
+                    }
+                }
+                h3 {
+                    letter-spacing: 2px;
+                    font-size: 35px;
+                    margin: 30px 0 0 0;
+                }
+                .sentence {
+                    width: 500px;
+                    margin: 5px 0 0 0;
+                    p {
+                        color: $black34-color;
+                        line-height: 2.0;
+                        letter-spacing: 1px;
+                        font-size: 18px;
+                        padding: 10px 0 10px 0;
+                    }
+                }
+                .result {
+                    h5 {
+                        margin: 15px 0 0 0;
+                        span {
+                            display: inline-block;
+                            color: $main-color;
+                            font-family: "Jost";
+                            font-weight: 600;
+                            border-bottom: solid 3px $main-color;
+                            font-size: 25px;
+                            padding: 0 0 5px 0;
+                        }
+                    }
+                    .catch {
+                        margin: 1px 0 0 0;
+                        .line {
+                            margin: 10px 0 0 0;
+                            p {
+                                display: inline-block;
+                                color: #ffffff;
+                                font-weight: 500;
+                                background: $main-color;
+                                letter-spacing: 2px;
+                                font-size: 22px;
+                                padding: 0 10px 0 10px;
+                            }
+                        }
+                    }
+                }
+            }
+            &:nth-child(2n) {
+                flex-direction: row-reverse;
+                .text {
+                    padding: 0 70px 0 0;
+                }
+                .deco {
+                    left: 100%;
+                    transform: translate(-100%,0%) skew(-30deg);
+                    background: linear-gradient(90deg,#fdf9f9 0%,#ffefef 70%, #ffe3e3 100%);
+                }
+            }
+        }
+    }
+}
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1024px～1280px(小型PC)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+    .feature {
+        margin: 50px 0 0 0;
+        .title {
+            padding: 40px 0 40px 0;
+            .back {
+                opacity: 0.3;
+                transform: translate(-50%, -50%);
+                letter-spacing: 18px;
+                font-size: 125px;
+            }
+            .en {
+                letter-spacing: 5px;
+                font-size: 20px;
+            }
+            ul {
+                li {
+                    letter-spacing: 3px;
+                    font-size: 20px;
+                    margin: 0 10px 0 0;
+                    padding: 5px 25px 5px 25px;
+                    &:before {
+                        @include gradeBorder(4px,3px);
+                    }
+                    &:last-child {
+                        margin: 0 0 0 0;
+                    }
+                }
+            }
+            h2 {
+                margin: 20px 0 0 0;
+                .sub {
+                    letter-spacing: 2px;
+                    font-size: 28px;
+                }
+                .main {
+                    letter-spacing: 3px;
+                    font-size: 40px;
+                    .inner {
+                        padding: 0 5px 0 5px;
+                        &::before {
+                            width: calc(100% - 10px);
+                            height: 3px;
+                        }
+                    }
+                }
+            }
+        }
+        .box-wrapper {
+            max-width: 100%;
+            margin: 0 auto 0;
+            padding: 0 2% 0 2%;
+            .box {
+                margin: 10px 0 0 0;
+                padding: 50px 0 50px 0;
+                .deco {
+                    width: 87%;
+                    height: 15%;
+                }
+                .thumb {
+                    width: 450px;
+                    height: 450px;
+                    .image {
+                        clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                        width: 100%;
+                        height: 100%;
+                        img {
+                            transform: scale(1.1);
+                            width: 100%;
+                            height: 100%;
+                        }
+                    }
+                    .bg {
+                        opacity: 0.3;
+                        clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                        top: 15px;
+                        left: 15px;
+                        background: repeating-linear-gradient(
+                        45deg,
+                        #ffffff,
+                        #ffffff 5px,
+                        $main-color 5px,
+                        $main-color 10px
+                        );
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+                .text {
+                    padding: 0 0 0 50px;
+                    h4 {
+                        .cover {
+                            .catch {
+                                letter-spacing: 3px;
+                                font-size: 18px;
+                            }
+                            .number {
+                                letter-spacing: -2px;
+                                font-size: 57px;
+                                padding: 0 0 0 10px;
+                            }
+                        }
+                    }
+                    h3 {
+                        letter-spacing: 2px;
+                        font-size: 32px;
+                        margin: 30px 0 0 0;
+                    }
+                    .sentence {
+                        width: 450px;
+                        margin: 5px 0 0 0;
+                        p {
+                            line-height: 2.0;
+                            letter-spacing: 1px;
+                            font-size: 17px;
+                            padding: 10px 0 10px 0;
+                        }
+                    }
+                    .result {
+                        h5 {
+                            margin: 15px 0 0 0;
+                            span {
+                                font-size: 24px;
+                                padding: 0 0 5px 0;
+                            }
+                        }
+                        .catch {
+                            margin: 1px 0 0 0;
+                            .line {
+                                margin: 10px 0 0 0;
+                                p {
+                                    letter-spacing: 2px;
+                                    font-size: 20px;
+                                    padding: 0 10px 0 10px;
+                                }
+                            }
+                        }
+                    }
+                }
+                &:nth-child(2n) {
+                    .text {
+                        padding: 0 50px 0 0;
+                    }
+                    .deco {
+                        left: 100%;
+                        transform: translate(-100%,0%) skew(-30deg);
+                        background: linear-gradient(90deg,#fdf9f9 0%,#ffefef 70%, #ffe3e3 100%);
+                    }
+                }
+            }
+        }
+    }
+} /* 1024px～1280px responsive-close */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .feature {
+        margin: 50px 0 0 0;
+        .title {
+            padding: 40px 0 40px 0;
+            .back {
+                opacity: 0.3;
+                transform: translate(-50%, -50%);
+                letter-spacing: 15px;
+                font-size: 115px;
+            }
+            .en {
+                letter-spacing: 5px;
+                font-size: 20px;
+            }
+            ul {
+                li {
+                    letter-spacing: 3px;
+                    font-size: 20px;
+                    margin: 0 10px 0 0;
+                    padding: 5px 25px 5px 25px;
+                    &:before {
+                        @include gradeBorder(4px,3px);
+                    }
+                    &:last-child {
+                        margin: 0 0 0 0;
+                    }
+                }
+            }
+            h2 {
+                margin: 20px 0 0 0;
+                .sub {
+                    letter-spacing: 2px;
+                    font-size: 22px;
+                }
+                .main {
+                    letter-spacing: 3px;
+                    font-size: 32px;
+                    .inner {
+                        padding: 0 5px 0 5px;
+                        &::before {
+                            width: calc(100% - 10px);
+                            height: 3px;
+                        }
+                    }
+                }
+            }
+        }
+        .box-wrapper {
+            max-width: 100%;
+            margin: 0 auto 0;
+            padding: 0 2% 0 2%;
+            .box {
+                margin: 10px 0 0 0;
+                padding: 50px 0 50px 0;
+                .deco {
+                    width: 87%;
+                    height: 15%;
+                }
+                .thumb {
+                    width: 45%;
+                    height: 300px;
+                    .image {
+                        clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                        width: 100%;
+                        height: 100%;
+                        img {
+                            transform: scale(1.1);
+                            width: 100%;
+                            height: 100%;
+                        }
+                    }
+                    .bg {
+                        opacity: 0.3;
+                        clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                        top: 15px;
+                        left: 15px;
+                        background: repeating-linear-gradient(
+                        45deg,
+                        #ffffff,
+                        #ffffff 5px,
+                        $main-color 5px,
+                        $main-color 10px
+                        );
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+                .text {
+                    width: 55%;
+                    padding: 0 0 0 30px;
+                    h4 {
+                        .cover {
+                            .catch {
+                                letter-spacing: 3px;
+                                font-size: 16px;
+                            }
+                            .number {
+                                letter-spacing: -2px;
+                                font-size: 50px;
+                                padding: 0 0 0 10px;
+                            }
+                        }
+                    }
+                    h3 {
+                        letter-spacing: 2px;
+                        font-size: 28px;
+                        margin: 30px 0 0 0;
+                    }
+                    .sentence {
+                        width: 100%;
+                        margin: 5px 0 0 0;
+                        p {
+                            line-height: 2.0;
+                            letter-spacing: 1px;
+                            font-size: 15px;
+                            padding: 10px 0 10px 0;
+                        }
+                    }
+                    .result {
+                        h5 {
+                            margin: 3px 0 0 0;
+                            span {
+                                font-size: 20px;
+                                padding: 0 0 5px 0;
+                            }
+                        }
+                        .catch {
+                            margin: 1px 0 0 0;
+                            .line {
+                                margin: 10px 0 0 0;
+                                p {
+                                    letter-spacing: 2px;
+                                    font-size: 16px;
+                                    padding: 0 10px 0 10px;
+                                }
+                            }
+                        }
+                    }
+                }
+                &:nth-child(2n) {
+                    .text {
+                        padding: 0 50px 0 0;
+                    }
+                    .deco {
+                        left: 100%;
+                        transform: translate(-100%,0%) skew(-30deg);
+                        background: linear-gradient(90deg,#fdf9f9 0%,#ffefef 70%, #ffe3e3 100%);
+                    }
+                }
+            }
+        }
+    }
+} /* 768px～1023px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+@media screen and (max-width: 767px) {
+    .feature {
+        margin: 50px 0 0 0;
+        .title {
+            padding: 40px 0 40px 0;
+            .back {
+                opacity: 0.3;
+                transform: translate(-50%, -50%);
+                letter-spacing: 10px;
+                font-size: 20vw;
+            }
+            .en {
+                letter-spacing: 5px;
+                font-size: 4.5vw;
+            }
+            ul {
+                li {
+                    letter-spacing: 3px;
+                    font-size: 20px;
+                    margin: 0 10px 0 0;
+                    padding: 5px 25px 5px 25px;
+                    &:before {
+                        @include gradeBorder(4px,3px);
+                    }
+                    &:last-child {
+                        margin: 0 0 0 0;
+                    }
+                }
+            }
+            h2 {
+                margin: 20px 0 0 0;
+                .sub {
+                    letter-spacing: 2px;
+                    font-size: 4.75vw;
+                    margin: 10px 0 0 0;
+                }
+                .main {
+                    letter-spacing: 3px;
+                    font-size: 7.25vw;
+                    .inner {
+                        padding: 0 5px 0 5px;
+                        &::before {
+                            width: calc(100% - 10px);
+                            height: 3px;
+                        }
+                    }
+                }
+            }
+        }
+        .box-wrapper {
+            max-width: 100%;
+            margin: 0 auto 0;
+            padding: 0 2% 0 2%;
+            .box {
+                display: block;
+                margin: 10px 0 0 0;
+                padding: 40px 0 40px 0;
+                .deco {
+                    width: 87%;
+                    height: 15%;
+                }
+                .thumb {
+                    width: 100%;
+                    height: 300px;
+                    margin: 0 auto 0;
+                    .image {
+                        clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                        width: 100%;
+                        height: 100%;
+                        img {
+                            transform: scale(1.1);
+                            width: 100%;
+                            height: 100%;
+                        }
+                    }
+                    .bg {
+                        opacity: 0.3;
+                        clip-path: polygon(14% 0, 100% 0%, 86% 100%, 0% 100%);
+                        top: 15px;
+                        left: 15px;
+                        background: repeating-linear-gradient(
+                        45deg,
+                        #ffffff,
+                        #ffffff 5px,
+                        $main-color 5px,
+                        $main-color 10px
+                        );
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+                .text {
+                    width: 100%;
+                    padding: 35px 4% 0 4%;
+                    h4 {
+                        .cover {
+                            .catch {
+                                letter-spacing: 3px;
+                                font-size: 5vw;
+                            }
+                            .number {
+                                letter-spacing: -2px;
+                                font-size: 12vw;
+                                padding: 0 0 0 10px;
+                            }
+                        }
+                    }
+                    h3 {
+                        letter-spacing: 2px;
+                        font-size: 6.5vw;
+                        margin: 30px 0 0 0;
+                    }
+                    .sentence {
+                        width: 100%;
+                        margin: 5px 0 0 0;
+                        p {
+                            line-height: 2.0;
+                            letter-spacing: 1px;
+                            font-size: 4vw;
+                            padding: 10px 0 10px 0;
+                        }
+                    }
+                    .result {
+                        h5 {
+                            margin: 3px 0 0 0;
+                            span {
+                                font-size: 5vw;
+                                padding: 0 0 5px 0;
+                            }
+                        }
+                        .catch {
+                            margin: 1px 0 0 0;
+                            .line {
+                                margin: 10px 0 0 0;
+                                p {
+                                    letter-spacing: 2px;
+                                    font-size: 4vw;
+                                    padding: 0 10px 0 10px;
+                                }
+                            }
+                        }
+                    }
+                }
+                &:nth-child(2n) {
+                    .text {
+                        padding: 35px 4% 0 4%;
+                    }
+                    .deco {
+                        left: 100%;
+                        transform: translate(-100%,0%) skew(-30deg);
+                        background: linear-gradient(90deg,#fdf9f9 0%,#ffefef 70%, #ffe3e3 100%);
+                    }
+                }
+            }
+        }
+    }
+} /* 767px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/

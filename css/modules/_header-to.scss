@@ -1,0 +1,247 @@
+@charset "utf-8";
+
+
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 HEADER-TO 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+@use '../default/_index' as *;
+
+.header-to {
+    position: relative;
+    z-index: 20;
+    max-width: 1920px;
+    margin: 0 auto 0;
+    padding: 0 1.5% 0 1.5%;
+    .box-wrapper {
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin: 0 auto 0;
+        .box {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            box-shadow: $box-shadow-main;
+            background: #ffffff;
+            width: calc(98% / 3);
+            margin: 0 1% 0 0;
+            padding: 15px 20px 15px 20px;
+            &::before {
+                @include gradeBorder(0px,3px);
+            }
+            &:nth-child(3n) {
+                margin: 0 0 0 0;
+            }
+            .icon {
+                line-height: 0;
+                width: 100px;
+                margin: 0 20px 0 0;
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+            .text {
+                border-left: solid 2px $light-color;
+                width: calc(100% - (100px + 20px));
+                padding: 0 0 0 20px;
+                h3 {
+                    font-weight: 600;
+                    .cover {
+                        display: inline-block;
+                        color: #ffffff;
+                        line-height: 1.25;
+                        background: $grade-color;
+                        letter-spacing: 1px;
+                        font-size: 19px;
+                        padding: 3px 15px 5px 15px;
+                    }
+                }
+                p {
+                    color: $black34-color;
+                    font-weight: 600;
+                    font-size: 19px;
+                    margin: 3px 0 0 0;
+                    .red {
+                        color: $main-color;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1024px～1280px(小型PC)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+    .header-to {
+        max-width: 100%;
+        margin: -30px auto 0;
+        padding: 0 1% 80px 1%;
+        .box-wrapper {
+            margin: 0 auto 0;
+            .box {
+                width: 32.5%;
+                margin: 0 calc(2.5% / 3) 0 0;
+                padding: 10px 10px 10px 10px;
+                &:nth-child(3n) {
+                    margin: 0 0 0 0;
+                }
+                .icon {
+                    line-height: 0;
+                    width: 6.5vw;
+                    margin: 0 10px 0 0;
+                    img {
+                        width: 100%;
+                        height: auto;
+                    }
+                }
+                .text {
+                    width: calc(100% - 6.5vw - 10px);
+                    padding: 0 0 0 10px;
+                    h3 {
+                        .cover {
+                            font-size: 15px;
+                            padding: 3px 10px 5px 10px;
+                        }
+                    }
+                    p {
+                        font-size: 14px;
+                        margin: 3px 0 0 0;
+                    }
+                }
+            }
+        }
+    }
+} /* 1024px～1280px responsive-close */
+
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .header-to {
+        max-width: 100%;
+        margin: -30px auto 0;
+        padding: 0 1% 10px 1%;
+        .box-wrapper {
+            justify-content: center;
+            .box {
+                width: 48.5%;
+                margin: 0 3% 0 0;
+                padding: 10px 10px 10px 10px;
+                &:nth-child(3n) {
+                    margin: 20px 0 0 0;
+                }
+                &:nth-child(2) {
+                    margin: 0 0 0 0;
+                }
+                .icon {
+                    line-height: 0;
+                    width: 90px;
+                    margin: 0 10px 0 0;
+                    padding: 0 0 0 0;
+                    img {
+                        width: 100%;
+                        height: auto;
+                    }
+                }
+                .text {
+                    width: calc(100% - 90px - 10px);
+                    padding: 0 0 0 10px;
+                    h3 {
+                        .cover {
+                            font-size: 15px;
+                            padding: 3px 10px 3px 10px;
+                        }
+                    }
+                    p {
+                        line-height: 1.35;
+                        font-size: 14px;
+                        margin: 5px 0 0 0;
+                        .pc-disblock {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+} /* 768px～1023px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+@media screen and (max-width: 767px) {
+    .header-to {
+        max-width: 100%;
+        margin: -30px auto 0;
+        padding: 0 2% 10px 2%;
+        .box-wrapper {
+            display: block;
+            .box {
+                width: 100%;
+                margin: 20px 0 0 0;
+                padding: 10px 5px 10px 10px;
+                &:nth-child(3n) {
+                    margin: 20px 0 0 0;
+                }
+                .icon {
+                    line-height: 0;
+                    width: 16vw;
+                    margin: 0 10px 0 0;
+                    img {
+                        width: 100%;
+                        height: auto;
+                    }
+                }
+                .text {
+                    width: calc(100% - 16vw - 10px);
+                    padding: 0 0 0 10px;
+                    h3 {
+                        .cover {
+                            font-size: 4vw;
+                            padding: 3px 10px 5px 10px;
+                        }
+                    }
+                    p {
+                        font-size: 3.5vw;
+                        margin: 3px 0 0 0;
+                    }
+                }
+            }
+        }
+    }
+} /* 767px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
